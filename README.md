@@ -1,2 +1,2 @@
 # Leet-Code-DSA
-Daily Leet Code DSA problem solutions in python and C++
+Daily Leet Code DSA problem solutions in  and C++
